@@ -37,4 +37,4 @@ uploaded_images/
 *.zip
 New Text Document.txt
 test.jpg
-report_charts/
+# report_charts/ — kept for screenshots
