@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env
+.venv/
+
+# Sensitive / credentials
+session.json
+telegram_config.json
+*.db
+*.sqlite3
+.env
+
+# Generated / user content
+generated_images/
+uploaded_images/
+
+# Compiled model (large binary)
+*.pkl
+
+# IDE
+.vscode/
+
+# Misc
+*.zip
+New Text Document.txt
+test.jpg
+report_charts/
